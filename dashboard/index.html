@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — pre-token protocols ranked by fitted implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark">◉</span><span class="name">TOKEN RADAR</span></div>
+  <p class="tagline">Which protocol is worth farming next — and what to do about it.</p>
+  <p class="meta" id="meta">Loading the snapshot…</p>
+</header>
+<nav class="tabs" id="tabs" aria-label="Views">
+  <button data-view="board" class="on" type="button">Board</button>
+  <button data-view="setaside" type="button">Set aside</button>
+  <button data-view="live" type="button">Live tokens</button>
+  <button data-view="method" type="button">Method</button>
+</nav>
+<section class="controls" id="controls">
+  <label>Search <input id="q" type="search" placeholder="Name or slug…" autocomplete="off"></label>
+  <label>Category <select id="cat"><option value="">All categories</option></select></label>
+  <label>Chain <select id="chain"><option value="">All chains</option></select></label>
+  <label class="check"><input id="watch" type="checkbox"> Watchlist only</label>
+  <label>Sort <select id="sort">
+    <option value="value">Implied value</option>
+    <option value="tvl">TVL</option>
+    <option value="growth">7-day change</option>
+    <option value="age">Age</option>
+  </select></label>
+</section>
+<main id="main" aria-busy="true"></main>
+<footer class="foot" id="foot"></footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

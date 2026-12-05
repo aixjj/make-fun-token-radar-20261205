@@ -1,0 +1,57 @@
+/* Token Radar — dark navy board, amber accent, one type scale. No network: system fonts only. */
+:root {
+  --bg: #0c1424; --panel: #111d33; --panel2: #16263f; --line: #24365a;
+  --ink: #eef2f8; --dim: #9db0cc; --faint: #6b7f9f;
+  --amber: #f2b544; --green: #3ddc97; --red: #ff6b6b; --blue: #6ea8fe;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+.top { padding: 28px 28px 8px; border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: baseline; gap: 10px; }
+.mark { color: var(--amber); font-size: 26px; line-height: 1; }
+.name { font-size: 26px; font-weight: 800; letter-spacing: .14em; }
+.tagline { margin: 6px 0 0; font-size: 17px; color: var(--dim); }
+.meta { margin: 10px 0 14px; font-size: 13px; color: var(--faint); }
+.tabs { display: flex; gap: 6px; padding: 12px 28px 0; }
+.tabs button { background: transparent; border: 1px solid var(--line); color: var(--dim); border-radius: 999px; padding: 7px 16px; font: inherit; cursor: pointer; }
+.tabs button.on { background: var(--amber); border-color: var(--amber); color: #1a1405; font-weight: 700; }
+.controls { display: flex; flex-wrap: wrap; gap: 14px; align-items: end; padding: 16px 28px; }
+.controls label { font-size: 12px; color: var(--faint); text-transform: uppercase; letter-spacing: .06em; }
+.controls input, .controls select { display: block; margin-top: 4px; background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font: 14px/1.2 inherit; }
+.controls input[type="search"] { width: 220px; }
+.controls .check { display: flex; gap: 6px; align-items: center; text-transform: none; letter-spacing: 0; font-size: 14px; color: var(--dim); padding-bottom: 8px; }
+.controls .check input { margin: 0; accent-color: var(--amber); }
+main { padding: 4px 28px 28px; }
+.count { color: var(--dim); font-size: 13px; margin: 4px 0 12px; }
+table { width: 100%; border-collapse: collapse; background: var(--panel); border-radius: 12px; overflow: hidden; }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--faint); background: var(--panel2); }
+tbody tr { cursor: pointer; }
+tbody tr:hover, tbody tr.sel { background: var(--panel2); }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.rank { color: var(--amber); font-weight: 800; }
+.star { color: var(--amber); font-weight: 700; }
+.up { color: var(--green); } .down { color: var(--red); }
+.pill { display: inline-block; background: var(--panel2); border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; font-size: 12px; color: var(--dim); }
+.detail { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; margin: 18px 0; }
+.detail h2 { margin: 0 0 2px; font-size: 22px; }
+.detail .sub { color: var(--dim); margin: 0 0 14px; }
+.detail h3 { margin: 18px 0 8px; font-size: 14px; text-transform: uppercase; letter-spacing: .06em; color: var(--faint); }
+.bars { display: grid; grid-template-columns: 170px 1fr 90px; gap: 6px 12px; align-items: center; font-size: 13px; }
+.bars .bar { height: 8px; background: var(--panel2); border-radius: 4px; overflow: hidden; }
+.bars .bar i { display: block; height: 100%; background: var(--amber); }
+.bars .neg i { background: var(--red); }
+.steps { margin: 0; padding-left: 20px; }
+.steps li { margin: 8px 0; }
+.steps li::marker { color: var(--amber); font-weight: 700; }
+.note { background: var(--panel2); border-left: 3px solid var(--amber); border-radius: 0 8px 8px 0; padding: 12px 14px; margin: 16px 0 0; font-size: 13px; color: var(--dim); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 12px 0; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.card b { display: block; font-size: 24px; color: var(--amber); }
+.card span { font-size: 13px; color: var(--dim); }
+.method { max-width: 760px; }
+.method h2 { font-size: 20px; margin: 18px 0 6px; }
+.method p, .method li { color: var(--dim); }
+.method code { background: var(--panel2); border-radius: 4px; padding: 1px 6px; color: var(--ink); font-size: 13px; }
+.foot { padding: 0 28px 28px; color: var(--faint); font-size: 12px; }
+@media (max-width: 900px) { .top, .tabs, .controls, main, .foot { padding-left: 14px; padding-right: 14px; } th:nth-child(4), td:nth-child(4), th:nth-child(7), td:nth-child(7) { display: none; } }
